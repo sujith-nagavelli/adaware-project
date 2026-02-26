@@ -1,0 +1,401 @@
+Age_Group,Gender,Daily_Screen_Time,Primary_Platform,Ad_Frequency,Ad_Type,Ad_Persuasiveness,Concern_Level
+13-15,Female,<2 hrs,Multiple,Rare,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,Multiple,Often,Sugary Drinks,Medium,Medium
+16-18,Female,<2 hrs,Multiple,Often,Sugary Drinks,Low,Medium
+19,Male,2-5 hrs,Multiple,Often,Snacks,Low,Medium
+16-18,Male,2-5 hrs,Instagram,Often,Fast Food,Medium,Medium
+16-18,Female,2-5 hrs,Multiple,Often,Snacks,High,Medium
+19,Female,2-5 hrs,YouTube,Often,Snacks,High,Medium
+19,Female,<2 hrs,TV,Often,Snacks,Medium,Medium
+16-18,Male,2-5 hrs,TV,Sometimes,Fast Food,High,Medium
+19,Male,>5 hrs,Multiple,Rare,Fast Food,High,Medium
+13-15,Male,>5 hrs,YouTube,Often,Fast Food,Low,Medium
+16-18,Female,>5 hrs,TV,Rare,Fast Food,High,Medium
+19,Male,2-5 hrs,Multiple,Sometimes,Snacks,Low,Medium
+19,Male,<2 hrs,Instagram,Rare,Sugary Drinks,Medium,Medium
+19,Female,>5 hrs,Instagram,Sometimes,Fast Food,Medium,Medium
+19,Male,<2 hrs,TV,Rare,Snacks,High,Medium
+13-15,Male,<2 hrs,TV,Often,Snacks,High,Medium
+16-18,Male,2-5 hrs,Instagram,Rare,Snacks,Low,Medium
+16-18,Male,>5 hrs,Instagram,Rare,Snacks,Low,Medium
+19,Female,<2 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Male,>5 hrs,YouTube,Sometimes,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,TV,Often,Snacks,High,High
+13-15,Male,<2 hrs,Instagram,Rare,Sugary Drinks,Medium,Medium
+19,Male,<2 hrs,TV,Sometimes,Snacks,Medium,Medium
+13-15,Male,2-5 hrs,Instagram,Often,Snacks,Medium,Medium
+13-15,Male,>5 hrs,TV,Rare,Fast Food,Medium,Medium
+13-15,Female,<2 hrs,YouTube,Often,Fast Food,Medium,Medium
+13-15,Male,>5 hrs,Instagram,Rare,Sugary Drinks,High,Medium
+16-18,Female,2-5 hrs,TV,Often,Snacks,Medium,Medium
+13-15,Female,>5 hrs,TV,Rare,Sugary Drinks,Low,Medium
+16-18,Female,<2 hrs,Multiple,Sometimes,Snacks,High,Medium
+13-15,Male,<2 hrs,Instagram,Often,Fast Food,Medium,Medium
+13-15,Female,2-5 hrs,YouTube,Often,Snacks,High,Medium
+13-15,Female,>5 hrs,YouTube,Rare,Fast Food,Medium,Medium
+19,Male,>5 hrs,YouTube,Often,Fast Food,Low,Medium
+16-18,Male,2-5 hrs,Instagram,Sometimes,Fast Food,Low,Medium
+16-18,Male,2-5 hrs,Instagram,Rare,Sugary Drinks,Low,Medium
+16-18,Male,<2 hrs,YouTube,Often,Fast Food,Low,Medium
+13-15,Female,>5 hrs,Multiple,Often,Fast Food,Low,Medium
+13-15,Male,<2 hrs,TV,Often,Fast Food,High,Medium
+13-15,Female,>5 hrs,Multiple,Often,Sugary Drinks,Low,Medium
+13-15,Female,>5 hrs,YouTube,Rare,Fast Food,High,Medium
+19,Female,<2 hrs,TV,Rare,Sugary Drinks,Medium,Medium
+13-15,Male,>5 hrs,Multiple,Rare,Snacks,High,Medium
+16-18,Female,>5 hrs,Instagram,Sometimes,Fast Food,High,Medium
+13-15,Male,<2 hrs,YouTube,Often,Fast Food,Low,Medium
+13-15,Male,2-5 hrs,Instagram,Often,Fast Food,Medium,Medium
+13-15,Female,<2 hrs,Instagram,Rare,Sugary Drinks,Low,Low
+13-15,Female,<2 hrs,Multiple,Often,Fast Food,High,Medium
+16-18,Female,<2 hrs,Instagram,Sometimes,Fast Food,Low,Medium
+16-18,Male,>5 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Female,>5 hrs,TV,Sometimes,Fast Food,High,Medium
+19,Female,<2 hrs,TV,Often,Sugary Drinks,High,Medium
+13-15,Male,>5 hrs,Instagram,Rare,Fast Food,Medium,Medium
+16-18,Female,>5 hrs,TV,Rare,Sugary Drinks,Low,Medium
+16-18,Female,>5 hrs,Instagram,Often,Snacks,Low,Medium
+13-15,Female,<2 hrs,TV,Often,Snacks,Medium,Medium
+16-18,Female,<2 hrs,Multiple,Often,Snacks,High,Medium
+13-15,Male,2-5 hrs,Multiple,Often,Sugary Drinks,High,Medium
+16-18,Male,2-5 hrs,TV,Rare,Fast Food,Low,Medium
+19,Female,2-5 hrs,Instagram,Often,Fast Food,Low,Medium
+16-18,Male,2-5 hrs,Multiple,Rare,Fast Food,Low,Medium
+19,Female,>5 hrs,TV,Often,Sugary Drinks,Low,Medium
+16-18,Female,<2 hrs,YouTube,Sometimes,Snacks,Low,Medium
+16-18,Female,<2 hrs,Instagram,Rare,Snacks,Low,Low
+16-18,Female,<2 hrs,Instagram,Rare,Sugary Drinks,High,Medium
+19,Male,2-5 hrs,TV,Sometimes,Snacks,Low,Medium
+13-15,Male,>5 hrs,TV,Often,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,Multiple,Often,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,TV,Often,Fast Food,Medium,Medium
+19,Female,>5 hrs,TV,Often,Fast Food,Medium,Medium
+16-18,Male,2-5 hrs,Multiple,Rare,Fast Food,Low,Medium
+19,Female,<2 hrs,TV,Sometimes,Fast Food,Low,Medium
+13-15,Female,>5 hrs,YouTube,Sometimes,Snacks,Low,Medium
+16-18,Male,>5 hrs,Multiple,Sometimes,Sugary Drinks,High,Medium
+13-15,Female,<2 hrs,TV,Often,Fast Food,High,Medium
+16-18,Male,<2 hrs,Multiple,Often,Snacks,Low,Medium
+16-18,Female,<2 hrs,Instagram,Sometimes,Fast Food,High,Medium
+16-18,Male,>5 hrs,Multiple,Rare,Sugary Drinks,High,Medium
+13-15,Female,>5 hrs,Instagram,Often,Sugary Drinks,High,High
+19,Male,<2 hrs,YouTube,Often,Fast Food,Medium,Medium
+19,Female,>5 hrs,Instagram,Rare,Snacks,Medium,Medium
+16-18,Male,2-5 hrs,TV,Often,Sugary Drinks,Low,Medium
+13-15,Female,2-5 hrs,TV,Rare,Fast Food,Medium,Medium
+16-18,Male,>5 hrs,YouTube,Sometimes,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,TV,Sometimes,Sugary Drinks,Low,Medium
+19,Male,2-5 hrs,Instagram,Rare,Sugary Drinks,Low,Medium
+19,Male,2-5 hrs,Instagram,Rare,Snacks,Low,Medium
+16-18,Female,>5 hrs,Multiple,Rare,Snacks,Low,Medium
+13-15,Male,<2 hrs,YouTube,Rare,Fast Food,High,Medium
+19,Female,2-5 hrs,Instagram,Sometimes,Sugary Drinks,Low,Medium
+19,Female,2-5 hrs,TV,Rare,Fast Food,High,Medium
+16-18,Female,2-5 hrs,YouTube,Rare,Sugary Drinks,Low,Medium
+13-15,Male,>5 hrs,YouTube,Often,Sugary Drinks,Medium,Medium
+19,Male,>5 hrs,Instagram,Rare,Sugary Drinks,Medium,Medium
+13-15,Female,<2 hrs,YouTube,Often,Fast Food,Low,Medium
+19,Female,>5 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+13-15,Female,>5 hrs,TV,Sometimes,Fast Food,High,Medium
+16-18,Female,>5 hrs,Multiple,Often,Fast Food,High,High
+13-15,Male,<2 hrs,YouTube,Sometimes,Fast Food,High,Medium
+13-15,Male,<2 hrs,TV,Often,Fast Food,High,Medium
+13-15,Female,>5 hrs,TV,Sometimes,Snacks,Low,Medium
+19,Female,>5 hrs,TV,Rare,Snacks,Medium,Medium
+16-18,Female,<2 hrs,TV,Rare,Snacks,High,Medium
+16-18,Female,<2 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Female,<2 hrs,TV,Sometimes,Sugary Drinks,Low,Medium
+16-18,Male,<2 hrs,Instagram,Sometimes,Snacks,Medium,Medium
+16-18,Female,>5 hrs,YouTube,Often,Sugary Drinks,High,High
+19,Female,>5 hrs,YouTube,Rare,Snacks,Low,Medium
+16-18,Female,<2 hrs,Multiple,Rare,Fast Food,High,Medium
+13-15,Female,2-5 hrs,Instagram,Sometimes,Fast Food,Medium,Medium
+16-18,Male,>5 hrs,YouTube,Sometimes,Fast Food,High,Medium
+16-18,Male,<2 hrs,TV,Sometimes,Snacks,High,Medium
+19,Female,>5 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,<2 hrs,Multiple,Often,Fast Food,Medium,Medium
+19,Male,>5 hrs,TV,Rare,Snacks,Medium,Medium
+19,Female,2-5 hrs,TV,Sometimes,Sugary Drinks,High,Medium
+13-15,Male,>5 hrs,YouTube,Often,Snacks,Low,Medium
+16-18,Female,>5 hrs,Multiple,Often,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,Multiple,Rare,Sugary Drinks,Low,Medium
+19,Male,<2 hrs,TV,Often,Sugary Drinks,High,Medium
+16-18,Male,2-5 hrs,TV,Often,Snacks,Low,Medium
+16-18,Male,>5 hrs,TV,Sometimes,Sugary Drinks,High,Medium
+13-15,Female,2-5 hrs,TV,Sometimes,Fast Food,Low,Medium
+16-18,Female,<2 hrs,Instagram,Rare,Snacks,Medium,Medium
+13-15,Male,>5 hrs,YouTube,Sometimes,Fast Food,Low,Medium
+13-15,Male,2-5 hrs,TV,Rare,Sugary Drinks,Medium,Medium
+19,Male,2-5 hrs,YouTube,Rare,Sugary Drinks,High,Medium
+19,Male,>5 hrs,TV,Sometimes,Snacks,Low,Medium
+19,Female,>5 hrs,YouTube,Often,Snacks,High,High
+16-18,Male,2-5 hrs,Multiple,Rare,Snacks,Low,Medium
+13-15,Male,<2 hrs,Multiple,Sometimes,Snacks,High,Medium
+13-15,Female,>5 hrs,TV,Often,Sugary Drinks,Medium,Medium
+19,Female,<2 hrs,Multiple,Rare,Snacks,Low,Low
+19,Female,<2 hrs,Multiple,Sometimes,Snacks,Medium,Medium
+13-15,Female,2-5 hrs,Multiple,Sometimes,Snacks,Low,Medium
+19,Female,>5 hrs,Instagram,Rare,Sugary Drinks,High,Medium
+16-18,Female,2-5 hrs,Multiple,Sometimes,Snacks,High,Medium
+16-18,Male,<2 hrs,Instagram,Often,Sugary Drinks,Low,Medium
+16-18,Male,2-5 hrs,TV,Often,Sugary Drinks,High,Medium
+16-18,Male,>5 hrs,TV,Sometimes,Snacks,High,Medium
+19,Male,2-5 hrs,Multiple,Rare,Snacks,High,Medium
+19,Female,2-5 hrs,Multiple,Rare,Snacks,High,Medium
+13-15,Male,>5 hrs,TV,Often,Fast Food,Medium,Medium
+16-18,Male,>5 hrs,Multiple,Sometimes,Fast Food,High,Medium
+13-15,Male,>5 hrs,Instagram,Sometimes,Sugary Drinks,Low,Medium
+13-15,Female,<2 hrs,TV,Sometimes,Fast Food,Medium,Medium
+16-18,Male,2-5 hrs,Instagram,Often,Sugary Drinks,High,Medium
+16-18,Female,2-5 hrs,Multiple,Rare,Snacks,Low,Medium
+13-15,Female,<2 hrs,YouTube,Often,Snacks,Medium,Medium
+19,Female,2-5 hrs,YouTube,Sometimes,Sugary Drinks,High,Medium
+16-18,Male,>5 hrs,TV,Rare,Sugary Drinks,Low,Medium
+19,Male,<2 hrs,TV,Often,Snacks,Low,Medium
+19,Female,>5 hrs,TV,Rare,Fast Food,Low,Medium
+13-15,Male,>5 hrs,Instagram,Often,Fast Food,Low,Medium
+13-15,Female,<2 hrs,TV,Often,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,TV,Sometimes,Fast Food,Medium,Medium
+13-15,Male,>5 hrs,Multiple,Sometimes,Sugary Drinks,High,Medium
+16-18,Female,<2 hrs,YouTube,Often,Snacks,Low,Medium
+16-18,Female,<2 hrs,TV,Rare,Fast Food,High,Medium
+13-15,Male,2-5 hrs,YouTube,Sometimes,Sugary Drinks,High,Medium
+13-15,Male,2-5 hrs,TV,Rare,Snacks,High,Medium
+13-15,Male,<2 hrs,TV,Sometimes,Snacks,Low,Medium
+16-18,Male,<2 hrs,TV,Rare,Fast Food,High,Medium
+19,Female,2-5 hrs,TV,Rare,Snacks,High,Medium
+13-15,Female,2-5 hrs,YouTube,Often,Snacks,High,Medium
+13-15,Female,>5 hrs,TV,Often,Snacks,Medium,Medium
+16-18,Male,<2 hrs,Multiple,Sometimes,Sugary Drinks,Low,Medium
+16-18,Male,>5 hrs,TV,Rare,Sugary Drinks,Low,Medium
+13-15,Female,<2 hrs,YouTube,Often,Snacks,Low,Medium
+13-15,Female,>5 hrs,Instagram,Rare,Snacks,Low,Medium
+19,Male,>5 hrs,Instagram,Sometimes,Snacks,High,Medium
+19,Female,2-5 hrs,Multiple,Rare,Sugary Drinks,High,Medium
+13-15,Female,>5 hrs,Multiple,Sometimes,Sugary Drinks,Low,Medium
+19,Female,<2 hrs,TV,Rare,Fast Food,Low,Low
+13-15,Male,<2 hrs,Multiple,Rare,Snacks,Medium,Medium
+13-15,Female,2-5 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+19,Male,<2 hrs,Multiple,Rare,Sugary Drinks,Medium,Medium
+19,Male,>5 hrs,YouTube,Rare,Sugary Drinks,Low,Medium
+13-15,Male,<2 hrs,Instagram,Often,Snacks,Low,Medium
+13-15,Male,2-5 hrs,Instagram,Rare,Sugary Drinks,Low,Medium
+16-18,Female,>5 hrs,Instagram,Rare,Fast Food,Medium,Medium
+19,Male,>5 hrs,TV,Rare,Sugary Drinks,Medium,Medium
+16-18,Male,>5 hrs,Multiple,Rare,Fast Food,High,Medium
+16-18,Female,2-5 hrs,Multiple,Often,Fast Food,High,Medium
+13-15,Male,>5 hrs,Instagram,Sometimes,Fast Food,High,Medium
+16-18,Male,<2 hrs,TV,Rare,Fast Food,High,Medium
+13-15,Female,>5 hrs,Multiple,Often,Sugary Drinks,Low,Medium
+16-18,Male,>5 hrs,TV,Sometimes,Fast Food,Medium,Medium
+13-15,Female,>5 hrs,Instagram,Rare,Snacks,Medium,Medium
+19,Female,<2 hrs,Multiple,Sometimes,Fast Food,High,Medium
+19,Female,>5 hrs,TV,Sometimes,Snacks,Low,Medium
+16-18,Female,>5 hrs,Multiple,Often,Snacks,High,High
+19,Male,<2 hrs,Instagram,Rare,Fast Food,High,Medium
+13-15,Male,2-5 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+19,Female,<2 hrs,TV,Rare,Fast Food,Low,Low
+19,Female,2-5 hrs,Instagram,Sometimes,Snacks,Low,Medium
+16-18,Female,<2 hrs,TV,Often,Sugary Drinks,Medium,Medium
+16-18,Male,2-5 hrs,YouTube,Often,Snacks,Medium,Medium
+13-15,Male,>5 hrs,YouTube,Sometimes,Snacks,High,Medium
+13-15,Male,<2 hrs,Instagram,Rare,Fast Food,Medium,Medium
+19,Male,>5 hrs,Multiple,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Female,>5 hrs,TV,Rare,Snacks,Medium,Medium
+13-15,Male,>5 hrs,Instagram,Rare,Snacks,Medium,Medium
+16-18,Female,2-5 hrs,YouTube,Sometimes,Fast Food,Medium,Medium
+16-18,Female,2-5 hrs,YouTube,Often,Fast Food,Medium,Medium
+16-18,Female,>5 hrs,Multiple,Often,Sugary Drinks,High,High
+13-15,Male,>5 hrs,TV,Often,Fast Food,High,High
+16-18,Male,>5 hrs,Multiple,Sometimes,Fast Food,Low,Medium
+16-18,Female,<2 hrs,Instagram,Often,Fast Food,High,Medium
+16-18,Male,<2 hrs,TV,Sometimes,Snacks,Low,Medium
+19,Female,>5 hrs,TV,Rare,Fast Food,High,Medium
+16-18,Male,<2 hrs,TV,Sometimes,Fast Food,High,Medium
+19,Male,2-5 hrs,TV,Sometimes,Fast Food,High,Medium
+13-15,Male,<2 hrs,Instagram,Sometimes,Fast Food,Low,Medium
+19,Female,>5 hrs,Instagram,Sometimes,Snacks,High,Medium
+19,Male,>5 hrs,YouTube,Often,Sugary Drinks,High,High
+19,Female,>5 hrs,YouTube,Rare,Sugary Drinks,Low,Medium
+19,Male,<2 hrs,Instagram,Sometimes,Sugary Drinks,Medium,Medium
+13-15,Female,>5 hrs,Instagram,Rare,Sugary Drinks,Low,Medium
+19,Female,<2 hrs,Multiple,Sometimes,Fast Food,Medium,Medium
+19,Male,2-5 hrs,TV,Often,Snacks,Low,Medium
+19,Female,<2 hrs,Instagram,Sometimes,Snacks,Low,Medium
+16-18,Female,2-5 hrs,Instagram,Often,Fast Food,High,Medium
+19,Female,2-5 hrs,TV,Sometimes,Snacks,High,Medium
+13-15,Female,>5 hrs,Multiple,Rare,Sugary Drinks,Medium,Medium
+16-18,Male,2-5 hrs,Instagram,Often,Fast Food,Low,Medium
+16-18,Female,2-5 hrs,Instagram,Often,Snacks,High,Medium
+16-18,Male,>5 hrs,TV,Rare,Fast Food,Low,Medium
+19,Male,2-5 hrs,Multiple,Sometimes,Snacks,Low,Medium
+19,Female,>5 hrs,Instagram,Sometimes,Sugary Drinks,Low,Medium
+19,Male,>5 hrs,YouTube,Rare,Snacks,Medium,Medium
+19,Female,2-5 hrs,Multiple,Often,Fast Food,Low,Medium
+19,Female,2-5 hrs,Instagram,Sometimes,Sugary Drinks,Medium,Medium
+19,Male,>5 hrs,Instagram,Often,Snacks,High,High
+19,Male,<2 hrs,Multiple,Rare,Snacks,Medium,Medium
+19,Female,2-5 hrs,TV,Rare,Snacks,Low,Medium
+13-15,Male,>5 hrs,Instagram,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,<2 hrs,TV,Rare,Sugary Drinks,High,Medium
+13-15,Female,<2 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Male,>5 hrs,TV,Rare,Fast Food,Low,Medium
+19,Female,>5 hrs,YouTube,Often,Sugary Drinks,High,High
+19,Male,2-5 hrs,TV,Sometimes,Snacks,Medium,Medium
+13-15,Male,2-5 hrs,Instagram,Rare,Snacks,Medium,Medium
+13-15,Male,<2 hrs,Instagram,Often,Sugary Drinks,Medium,Medium
+13-15,Female,<2 hrs,YouTube,Rare,Sugary Drinks,High,Medium
+19,Female,>5 hrs,TV,Sometimes,Sugary Drinks,Low,Medium
+16-18,Male,<2 hrs,TV,Rare,Snacks,Low,Low
+13-15,Male,<2 hrs,Multiple,Often,Snacks,Medium,Medium
+16-18,Male,<2 hrs,Instagram,Sometimes,Fast Food,High,Medium
+13-15,Female,>5 hrs,YouTube,Often,Fast Food,High,High
+19,Male,<2 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+13-15,Male,<2 hrs,Instagram,Rare,Snacks,Medium,Medium
+19,Male,>5 hrs,Instagram,Often,Snacks,Low,Medium
+13-15,Male,<2 hrs,Instagram,Often,Snacks,Medium,Medium
+13-15,Male,2-5 hrs,Multiple,Often,Sugary Drinks,High,Medium
+13-15,Male,2-5 hrs,YouTube,Rare,Fast Food,High,Medium
+13-15,Male,>5 hrs,Instagram,Rare,Fast Food,Low,Medium
+13-15,Male,>5 hrs,TV,Often,Fast Food,High,High
+13-15,Male,<2 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+13-15,Female,2-5 hrs,Instagram,Often,Fast Food,Low,Medium
+16-18,Male,>5 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,>5 hrs,YouTube,Rare,Sugary Drinks,High,Medium
+16-18,Female,2-5 hrs,Instagram,Often,Sugary Drinks,Low,Medium
+13-15,Male,2-5 hrs,TV,Rare,Sugary Drinks,High,Medium
+13-15,Female,2-5 hrs,Multiple,Rare,Fast Food,High,Medium
+13-15,Male,>5 hrs,Instagram,Often,Sugary Drinks,High,High
+13-15,Male,2-5 hrs,YouTube,Sometimes,Snacks,High,Medium
+19,Female,2-5 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+13-15,Male,2-5 hrs,Multiple,Sometimes,Sugary Drinks,Low,Medium
+19,Male,2-5 hrs,YouTube,Sometimes,Fast Food,High,Medium
+13-15,Male,>5 hrs,TV,Sometimes,Sugary Drinks,High,Medium
+16-18,Male,<2 hrs,Instagram,Often,Sugary Drinks,High,Medium
+16-18,Female,2-5 hrs,Instagram,Often,Fast Food,High,Medium
+13-15,Female,2-5 hrs,TV,Sometimes,Fast Food,Medium,Medium
+16-18,Male,2-5 hrs,Multiple,Often,Sugary Drinks,High,Medium
+19,Male,>5 hrs,TV,Rare,Fast Food,High,Medium
+16-18,Male,<2 hrs,Multiple,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,>5 hrs,Multiple,Often,Snacks,Low,Medium
+19,Female,>5 hrs,YouTube,Sometimes,Snacks,High,Medium
+19,Male,2-5 hrs,TV,Rare,Sugary Drinks,High,Medium
+19,Female,2-5 hrs,Multiple,Sometimes,Fast Food,Medium,Medium
+13-15,Female,2-5 hrs,Instagram,Often,Sugary Drinks,Low,Medium
+19,Male,2-5 hrs,Instagram,Rare,Snacks,Medium,Medium
+13-15,Female,<2 hrs,TV,Sometimes,Sugary Drinks,Low,Medium
+13-15,Female,<2 hrs,Multiple,Rare,Snacks,Medium,Medium
+13-15,Female,2-5 hrs,YouTube,Often,Sugary Drinks,Low,Medium
+16-18,Female,2-5 hrs,Multiple,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,2-5 hrs,Multiple,Sometimes,Snacks,Low,Medium
+13-15,Female,2-5 hrs,Multiple,Rare,Snacks,Medium,Medium
+16-18,Female,<2 hrs,Instagram,Rare,Fast Food,Low,Low
+16-18,Female,2-5 hrs,Instagram,Sometimes,Fast Food,Low,Medium
+13-15,Male,2-5 hrs,TV,Rare,Fast Food,Low,Medium
+13-15,Male,<2 hrs,Multiple,Sometimes,Snacks,Medium,Medium
+19,Male,2-5 hrs,YouTube,Rare,Sugary Drinks,Medium,Medium
+19,Female,2-5 hrs,Multiple,Often,Sugary Drinks,High,Medium
+19,Female,2-5 hrs,Multiple,Rare,Fast Food,Low,Medium
+13-15,Male,>5 hrs,TV,Rare,Snacks,Medium,Medium
+16-18,Male,<2 hrs,Multiple,Often,Sugary Drinks,High,Medium
+19,Female,>5 hrs,Instagram,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Male,<2 hrs,Instagram,Often,Snacks,Medium,Medium
+19,Male,>5 hrs,Instagram,Sometimes,Fast Food,High,Medium
+19,Female,<2 hrs,TV,Rare,Snacks,Medium,Medium
+19,Female,2-5 hrs,TV,Often,Snacks,High,Medium
+19,Female,>5 hrs,Multiple,Often,Snacks,High,High
+16-18,Female,>5 hrs,TV,Often,Fast Food,Low,Medium
+13-15,Male,<2 hrs,Instagram,Often,Fast Food,High,Medium
+16-18,Female,2-5 hrs,YouTube,Sometimes,Sugary Drinks,Medium,Medium
+16-18,Female,>5 hrs,TV,Sometimes,Sugary Drinks,High,Medium
+19,Male,2-5 hrs,TV,Often,Fast Food,Low,Medium
+16-18,Female,>5 hrs,Instagram,Often,Sugary Drinks,Low,Medium
+16-18,Female,2-5 hrs,Multiple,Often,Fast Food,Low,Medium
+16-18,Male,<2 hrs,Multiple,Rare,Sugary Drinks,High,Medium
+16-18,Female,<2 hrs,Instagram,Sometimes,Snacks,Medium,Medium
+16-18,Male,>5 hrs,Instagram,Rare,Fast Food,High,Medium
+16-18,Female,<2 hrs,Instagram,Rare,Fast Food,Low,Low
+13-15,Female,2-5 hrs,Multiple,Sometimes,Sugary Drinks,High,Medium
+13-15,Female,>5 hrs,Multiple,Sometimes,Sugary Drinks,High,Medium
+16-18,Male,<2 hrs,Instagram,Rare,Fast Food,High,Medium
+19,Female,2-5 hrs,YouTube,Sometimes,Sugary Drinks,Low,Medium
+19,Male,>5 hrs,YouTube,Often,Snacks,Low,Medium
+19,Male,<2 hrs,Instagram,Rare,Sugary Drinks,High,Medium
+19,Male,2-5 hrs,YouTube,Sometimes,Fast Food,High,Medium
+13-15,Female,<2 hrs,YouTube,Rare,Sugary Drinks,High,Medium
+13-15,Female,2-5 hrs,YouTube,Sometimes,Snacks,Low,Medium
+13-15,Male,>5 hrs,Multiple,Often,Sugary Drinks,High,High
+16-18,Female,<2 hrs,YouTube,Sometimes,Snacks,Medium,Medium
+19,Female,<2 hrs,YouTube,Sometimes,Fast Food,Low,Medium
+13-15,Female,>5 hrs,YouTube,Often,Fast Food,Medium,Medium
+13-15,Female,2-5 hrs,Instagram,Often,Snacks,High,Medium
+19,Male,>5 hrs,YouTube,Often,Snacks,High,High
+19,Female,2-5 hrs,TV,Rare,Sugary Drinks,Medium,Medium
+16-18,Female,2-5 hrs,YouTube,Sometimes,Snacks,Low,Medium
+13-15,Male,>5 hrs,Instagram,Sometimes,Snacks,Medium,Medium
+19,Female,2-5 hrs,YouTube,Often,Sugary Drinks,High,Medium
+16-18,Male,2-5 hrs,YouTube,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,<2 hrs,Instagram,Sometimes,Fast Food,Medium,Medium
+19,Female,<2 hrs,TV,Often,Sugary Drinks,High,Medium
+13-15,Male,2-5 hrs,Instagram,Rare,Sugary Drinks,Low,Medium
+13-15,Male,<2 hrs,YouTube,Sometimes,Sugary Drinks,Low,Medium
+13-15,Female,>5 hrs,TV,Sometimes,Sugary Drinks,High,Medium
+16-18,Female,>5 hrs,TV,Rare,Sugary Drinks,Medium,Medium
+16-18,Female,>5 hrs,TV,Sometimes,Fast Food,Low,Medium
+13-15,Male,>5 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+13-15,Male,>5 hrs,Instagram,Rare,Fast Food,Low,Medium
+16-18,Male,2-5 hrs,Instagram,Sometimes,Sugary Drinks,Medium,Medium
+13-15,Male,2-5 hrs,Multiple,Often,Sugary Drinks,High,Medium
+16-18,Female,2-5 hrs,YouTube,Sometimes,Snacks,Medium,Medium
+13-15,Female,2-5 hrs,Instagram,Sometimes,Fast Food,Medium,Medium
+13-15,Male,>5 hrs,YouTube,Sometimes,Snacks,Medium,Medium
+16-18,Female,<2 hrs,YouTube,Often,Snacks,Medium,Medium
+16-18,Male,>5 hrs,Multiple,Often,Fast Food,Low,Medium
+16-18,Female,>5 hrs,Multiple,Sometimes,Fast Food,Medium,Medium
+19,Female,2-5 hrs,TV,Rare,Fast Food,Low,Medium
+19,Female,>5 hrs,Instagram,Sometimes,Fast Food,Medium,Medium
+16-18,Male,2-5 hrs,Multiple,Often,Snacks,High,Medium
+13-15,Female,>5 hrs,Multiple,Sometimes,Snacks,Low,Medium
+19,Male,2-5 hrs,Instagram,Rare,Sugary Drinks,High,Medium
+19,Female,<2 hrs,YouTube,Sometimes,Fast Food,Low,Medium
+13-15,Female,>5 hrs,YouTube,Often,Sugary Drinks,High,High
+19,Male,>5 hrs,YouTube,Often,Fast Food,High,High
+13-15,Male,>5 hrs,Instagram,Sometimes,Snacks,High,Medium
+16-18,Male,2-5 hrs,Instagram,Sometimes,Sugary Drinks,Low,Medium
+19,Male,2-5 hrs,Instagram,Often,Fast Food,High,Medium
+13-15,Female,<2 hrs,TV,Sometimes,Sugary Drinks,Low,Medium
+16-18,Male,2-5 hrs,Multiple,Often,Fast Food,High,Medium
+13-15,Male,2-5 hrs,Instagram,Often,Fast Food,High,Medium
+19,Female,<2 hrs,Multiple,Rare,Snacks,Medium,Medium
+19,Female,<2 hrs,YouTube,Often,Fast Food,Medium,Medium
+13-15,Female,<2 hrs,TV,Rare,Sugary Drinks,High,Medium
+19,Female,>5 hrs,Multiple,Often,Sugary Drinks,Low,Medium
+16-18,Male,>5 hrs,TV,Sometimes,Fast Food,Low,Medium
+19,Male,<2 hrs,YouTube,Sometimes,Sugary Drinks,Medium,Medium
+19,Female,2-5 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium
+13-15,Male,>5 hrs,TV,Rare,Fast Food,High,Medium
+19,Female,<2 hrs,Instagram,Sometimes,Fast Food,Low,Medium
+19,Female,<2 hrs,YouTube,Rare,Fast Food,High,Medium
+16-18,Male,<2 hrs,Instagram,Sometimes,Snacks,High,Medium
+19,Male,<2 hrs,Instagram,Rare,Fast Food,Low,Low
+16-18,Male,>5 hrs,YouTube,Sometimes,Fast Food,Medium,Medium
+16-18,Female,<2 hrs,TV,Sometimes,Fast Food,High,Medium
+16-18,Female,<2 hrs,TV,Often,Fast Food,Medium,Medium
+13-15,Male,<2 hrs,YouTube,Rare,Fast Food,Medium,Medium
+13-15,Female,<2 hrs,YouTube,Sometimes,Sugary Drinks,High,Medium
+13-15,Female,<2 hrs,YouTube,Often,Snacks,Medium,Medium
+19,Female,>5 hrs,Multiple,Rare,Snacks,High,Medium
+19,Female,>5 hrs,Instagram,Often,Sugary Drinks,Low,Medium
+16-18,Female,2-5 hrs,Instagram,Sometimes,Sugary Drinks,Low,Medium
+13-15,Female,2-5 hrs,YouTube,Often,Sugary Drinks,Low,Medium
+13-15,Female,>5 hrs,Multiple,Often,Snacks,High,High
+13-15,Male,>5 hrs,TV,Often,Sugary Drinks,Low,Medium
+13-15,Female,<2 hrs,Instagram,Rare,Fast Food,High,Medium
+16-18,Male,>5 hrs,TV,Often,Snacks,Medium,Medium
+16-18,Male,<2 hrs,YouTube,Often,Fast Food,Low,Medium
+19,Female,2-5 hrs,Multiple,Rare,Fast Food,High,Medium
+16-18,Male,<2 hrs,Multiple,Often,Fast Food,Low,Medium
+19,Female,2-5 hrs,TV,Often,Sugary Drinks,High,Medium
+13-15,Female,<2 hrs,Instagram,Rare,Snacks,Low,Low
+19,Female,2-5 hrs,YouTube,Often,Fast Food,Low,Medium
+19,Male,<2 hrs,TV,Sometimes,Sugary Drinks,Medium,Medium

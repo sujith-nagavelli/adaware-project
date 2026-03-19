@@ -9,19 +9,14 @@ export default function Results({ result, onNavigate }: ResultsProps) {
 
   if (!result) {
     return (
-      <div style={{ padding: "20px" }}>
-        <h2>No prediction available.</h2>
+      <div className="max-w-3xl mx-auto p-10 text-center">
+        <h2 className="text-2xl font-semibold mb-4">
+          No prediction available
+        </h2>
+
         <button
           onClick={() => onNavigate("predict")}
-          style={{
-            marginTop: "10px",
-            padding: "8px 16px",
-            backgroundColor: "#2563eb",
-            color: "white",
-            border: "none",
-            borderRadius: "6px",
-            cursor: "pointer",
-          }}
+          className="bg-blue-600 text-white px-6 py-3 rounded-lg"
         >
           Go Back to Predict
         </button>
@@ -30,49 +25,68 @@ export default function Results({ result, onNavigate }: ResultsProps) {
   }
 
   return (
-    <div style={{ padding: "20px" }}>
-      <h1>Prediction Results</h1>
+    <div className="max-w-6xl mx-auto p-10">
 
-      <div style={{ marginTop: "20px" }}>
-        <h2>Prediction:</h2>
-        <p style={{ fontSize: "20px", fontWeight: "bold" }}>
+      <h1 className="text-4xl font-bold mb-10">
+        AI Prediction Results
+      </h1>
+
+      <div className="bg-white shadow rounded-xl p-6 mb-8">
+        <h2 className="text-xl text-slate-500 mb-2">
+          Predicted Concern Level
+        </h2>
+
+        <p className="text-3xl font-bold text-blue-700">
           {result.prediction}
         </p>
       </div>
 
-      <div style={{ marginTop: "20px" }}>
-        <h2>Confidence:</h2>
-        <p style={{ fontSize: "18px" }}>
-          {(result.confidence * 100).toFixed(2)}%
-        </p>
+      <div className="grid md:grid-cols-2 gap-8 mb-10">
+
+        <div className="bg-white shadow rounded-xl p-6 text-center">
+          <h3 className="text-lg font-semibold mb-4">
+            Random Forest Confidence
+          </h3>
+
+          <p className="text-4xl font-bold text-blue-600">
+            {(result.rf_confidence * 100).toFixed(2)}%
+          </p>
+        </div>
+
+        <div className="bg-white shadow rounded-xl p-6 text-center">
+          <h3 className="text-lg font-semibold mb-4">
+            Logistic Regression Confidence
+          </h3>
+
+          <p className="text-4xl font-bold text-green-600">
+            {(result.lr_confidence * 100).toFixed(2)}%
+          </p>
+        </div>
+
       </div>
 
       {result.shap_plot && (
-        <div style={{ marginTop: "30px" }}>
-          <h3>Feature Impact (SHAP)</h3>
+        <div className="bg-white shadow rounded-xl p-6 mb-10">
+          <h3 className="text-xl font-semibold mb-4">
+            Explainability — Feature Contribution (SHAP)
+          </h3>
+
           <img
             src={`data:image/png;base64,${result.shap_plot}`}
-            alt="SHAP Explanation"
-            style={{ width: "100%", borderRadius: "8px", border: "1px solid #ccc" }}
+            className="w-full rounded-lg border"
           />
         </div>
       )}
 
-      <div style={{ marginTop: "30px" }}>
+      <div className="text-center">
         <button
           onClick={() => onNavigate("predict")}
-          style={{
-            padding: "10px 20px",
-            backgroundColor: "#2563eb",
-            color: "white",
-            border: "none",
-            borderRadius: "6px",
-            cursor: "pointer",
-          }}
+          className="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg"
         >
           Make Another Prediction
         </button>
       </div>
+
     </div>
   );
 }

@@ -1,86 +1,113 @@
-import { useEffect, useState } from "react";
-
-interface ModelMetrics {
-  random_forest: {
-    accuracy: number;
-    precision: number;
-    recall: number;
-    f1_score: number;
-  };
-}
+import { useEffect, useState } from "react"
+import {
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ResponsiveContainer
+} from "recharts"
 
 export default function ModelInsights() {
-  const [metrics, setMetrics] = useState<ModelMetrics | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    const fetchMetrics = async () => {
-      try {
-        const response = await fetch("http://localhost:5000/api/metrics");
+  const [data,setData] = useState<any[]>([])
+  const [metrics,setMetrics] = useState<any>(null)
+  const [confusion,setConfusion] = useState<string>("")
 
-        if (!response.ok) {
-          throw new Error("Backend server not responding");
-        }
+  useEffect(()=>{
 
-        const data = await response.json();
-        setMetrics(data);
-      } catch (err) {
-        setError(
-          err instanceof Error ? err.message : "Failed to fetch model metrics"
-        );
-      } finally {
-        setLoading(false);
-      }
-    };
+    fetch("http://localhost:5000/api/metrics")
+      .then(res=>res.json())
+      .then(m=>{
 
-    fetchMetrics();
-  }, []);
+        setMetrics(m)
 
-  if (loading) {
-    return <div style={{ padding: "20px" }}>Loading model metrics...</div>;
-  }
+        setData([
+          { name:"Random Forest", accuracy: (m.rf_accuracy*100).toFixed(2) },
+          { name:"Logistic Regression", accuracy:(m.lr_accuracy*100).toFixed(2)}
+        ])
+      })
 
-  if (error) {
-    return (
-      <div style={{ padding: "20px", color: "red" }}>
-        <h2>Error</h2>
-        <p>{error}</p>
-      </div>
-    );
-  }
+    fetch("http://localhost:5000/api/confusion")
+      .then(res=>res.json())
+      .then(d=>{
+        if(d.image) setConfusion(d.image)
+      })
 
-  if (!metrics || !metrics.random_forest) {
-    return (
-      <div style={{ padding: "20px" }}>
-        No model metrics available.
-      </div>
-    );
-  }
-
-  const rf = metrics.random_forest;
+  },[])
 
   return (
-    <div style={{ padding: "20px" }}>
-      <h1>Model Insights</h1>
+    <div className="p-10">
 
-      <div style={{ marginTop: "20px", fontSize: "18px" }}>
-        <p>
-          <strong>Accuracy:</strong> {(rf.accuracy * 100).toFixed(2)}%
-        </p>
+      <h1 className="text-4xl font-bold mb-8">
+        Model Performance Insights
+      </h1>
 
-        <p>
-          <strong>Precision:</strong> {(rf.precision * 100).toFixed(2)}%
-        </p>
+      {metrics && (
+        <div className="grid grid-cols-4 gap-6 mb-10">
 
-        <p>
-          <strong>Recall:</strong> {(rf.recall * 100).toFixed(2)}%
-        </p>
+          <div className="bg-white shadow rounded-xl p-6">
+            <p className="text-gray-500">RF Accuracy</p>
+            <h2 className="text-3xl text-blue-600 font-bold">
+              {(metrics.rf_accuracy*100).toFixed(2)}%
+            </h2>
+          </div>
 
-        <p>
-          <strong>F1 Score:</strong> {(rf.f1_score * 100).toFixed(2)}%
-        </p>
+          <div className="bg-white shadow rounded-xl p-6">
+            <p className="text-gray-500">RF F1 Score</p>
+            <h2 className="text-3xl text-green-600 font-bold">
+              {(metrics.rf_f1*100).toFixed(2)}%
+            </h2>
+          </div>
+
+          <div className="bg-white shadow rounded-xl p-6">
+            <p className="text-gray-500">LR Accuracy</p>
+            <h2 className="text-3xl text-purple-600 font-bold">
+              {(metrics.lr_accuracy*100).toFixed(2)}%
+            </h2>
+          </div>
+
+          <div className="bg-white shadow rounded-xl p-6">
+            <p className="text-gray-500">LR F1 Score</p>
+            <h2 className="text-3xl text-orange-600 font-bold">
+              {(metrics.lr_f1*100).toFixed(2)}%
+            </h2>
+          </div>
+
+        </div>
+      )}
+
+      <div className="bg-white shadow rounded-xl p-8 mb-10">
+        <h2 className="text-xl font-semibold mb-6">
+          Model Accuracy Comparison
+        </h2>
+
+        {data.length>0 && (
+          <ResponsiveContainer width="100%" height={350}>
+            <BarChart data={data}>
+              <CartesianGrid strokeDasharray="3 3"/>
+              <XAxis dataKey="name"/>
+              <YAxis/>
+              <Tooltip/>
+              <Bar dataKey="accuracy"/>
+            </BarChart>
+          </ResponsiveContainer>
+        )}
       </div>
+
+      <div className="bg-white shadow rounded-xl p-8">
+        <h2 className="text-xl font-semibold mb-6">
+          Random Forest Confusion Matrix
+        </h2>
+
+        {confusion
+          ? <img src={`data:image/png;base64,${confusion}`} className="mx-auto"/>
+          : <p>No confusion matrix</p>
+        }
+
+      </div>
+
     </div>
-  );
+  )
 }

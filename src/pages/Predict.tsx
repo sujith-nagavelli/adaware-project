@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Loader2 } from 'lucide-react';
 
 export default function Predict() {
+
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<any>(null);
@@ -16,6 +17,10 @@ export default function Predict() {
     ad_persuasiveness: 'Low',
   });
 
+  const updateFormData = (field: string, value: string) => {
+    setFormData({ ...formData, [field]: value });
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
@@ -25,9 +30,7 @@ export default function Predict() {
     try {
       const response = await fetch('http://localhost:5000/api/predict', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           Age_Group: formData.age_group,
           Gender: formData.gender,
@@ -46,45 +49,48 @@ export default function Predict() {
       }
 
       setResult(data);
+
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'An error occurred');
+      setError(err instanceof Error ? err.message : 'Error');
     } finally {
       setLoading(false);
     }
   };
 
-  const updateFormData = (field: string, value: string) => {
-    setFormData({ ...formData, [field]: value });
-  };
-
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div className="max-w-5xl mx-auto px-6 py-12">
 
-      <div className="text-center mb-8">
-        <h1 className="text-4xl font-bold text-slate-900 mb-2">
+      {/* TITLE */}
+      <div className="text-center mb-10">
+        <h1 className="text-4xl font-bold text-slate-800">
           Concern Level Assessment
         </h1>
-        <p className="text-slate-600">
-          Provide information about media exposure and advertising interaction
+        <p className="text-slate-500 mt-2">
+          Explainable AI prediction of adolescent exposure impact
         </p>
       </div>
 
+      {/* ERROR */}
       {error && (
-        <div className="mb-6 bg-red-50 border border-red-200 rounded-lg p-4">
-          <p className="text-red-800 text-sm">{error}</p>
+        <div className="bg-red-50 border border-red-200 text-red-700 p-4 rounded mb-6">
+          {error}
         </div>
       )}
 
       {/* FORM */}
-      <form onSubmit={handleSubmit} className="bg-white rounded-xl shadow-lg p-8 border border-slate-200">
+      <form onSubmit={handleSubmit} className="bg-white shadow-xl rounded-2xl p-8 border">
+
         <div className="grid md:grid-cols-2 gap-6">
 
+          {/* AGE */}
           <div>
-            <label className="block text-sm font-semibold mb-2">Age Group</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Age Group
+            </label>
             <select
               value={formData.age_group}
               onChange={(e) => updateFormData('age_group', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="13-15">13-15 years</option>
               <option value="16-18">16-18 years</option>
@@ -92,24 +98,30 @@ export default function Predict() {
             </select>
           </div>
 
+          {/* GENDER */}
           <div>
-            <label className="block text-sm font-semibold mb-2">Gender</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Gender
+            </label>
             <select
               value={formData.gender}
               onChange={(e) => updateFormData('gender', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="Male">Male</option>
               <option value="Female">Female</option>
             </select>
           </div>
 
+          {/* SCREEN TIME */}
           <div>
-            <label className="block text-sm font-semibold mb-2">Daily Screen Time</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Daily Screen Time
+            </label>
             <select
               value={formData.screen_time}
               onChange={(e) => updateFormData('screen_time', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="<2 hrs">Less than 2 hours</option>
               <option value="2-5 hrs">2-5 hours</option>
@@ -117,26 +129,32 @@ export default function Predict() {
             </select>
           </div>
 
+          {/* PLATFORM */}
           <div>
-            <label className="block text-sm font-semibold mb-2">Primary Platform</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Primary Platform
+            </label>
             <select
               value={formData.platform}
               onChange={(e) => updateFormData('platform', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="YouTube">YouTube</option>
               <option value="Instagram">Instagram</option>
               <option value="TV">TV</option>
-              <option value="Multiple">Multiple Platforms</option>
+              <option value="Multiple">Multiple</option>
             </select>
           </div>
 
+          {/* AD FREQUENCY */}
           <div>
-            <label className="block text-sm font-semibold mb-2">Ad Frequency</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Advertisement Frequency
+            </label>
             <select
               value={formData.ad_frequency}
               onChange={(e) => updateFormData('ad_frequency', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="Rare">Rare</option>
               <option value="Sometimes">Sometimes</option>
@@ -144,12 +162,15 @@ export default function Predict() {
             </select>
           </div>
 
+          {/* AD TYPE */}
           <div>
-            <label className="block text-sm font-semibold mb-2">Ad Type</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Advertisement Type
+            </label>
             <select
               value={formData.ad_type}
               onChange={(e) => updateFormData('ad_type', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="Fast Food">Fast Food</option>
               <option value="Sugary Drinks">Sugary Drinks</option>
@@ -157,12 +178,17 @@ export default function Predict() {
             </select>
           </div>
 
+          {/* PERSUASIVENESS */}
           <div className="md:col-span-2">
-            <label className="block text-sm font-semibold mb-2">Ad Persuasiveness</label>
+            <label className="font-semibold text-sm mb-1 block">
+              Advertisement Persuasiveness
+            </label>
             <select
               value={formData.ad_persuasiveness}
-              onChange={(e) => updateFormData('ad_persuasiveness', e.target.value)}
-              className="w-full px-4 py-3 border rounded-lg"
+              onChange={(e) =>
+                updateFormData('ad_persuasiveness', e.target.value)
+              }
+              className="w-full border px-4 py-3 rounded-lg"
             >
               <option value="Low">Low</option>
               <option value="Medium">Medium</option>
@@ -172,41 +198,48 @@ export default function Predict() {
 
         </div>
 
-        <div className="mt-8 flex justify-center">
+        {/* BUTTON */}
+        <div className="text-center mt-8">
           <button
-            type="submit"
             disabled={loading}
-            className="bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-semibold flex items-center gap-2"
+            className="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-xl text-lg font-semibold flex items-center gap-2 mx-auto"
           >
-            {loading && <Loader2 className="h-5 w-5 animate-spin" />}
-            {loading ? 'Analyzing...' : 'Get Prediction'}
+            {loading && <Loader2 className="animate-spin h-5 w-5" />}
+            {loading ? "Analyzing..." : "Get Prediction"}
           </button>
         </div>
+
       </form>
 
-      {/* RESULT SECTION */}
+      {/* RESULT */}
       {result && (
-        <div className="mt-10 bg-white p-8 rounded-xl shadow-lg border">
-          <h2 className="text-2xl font-bold mb-4">
+        <div className="bg-white shadow-xl rounded-2xl p-8 mt-10 border">
+
+          <h2 className="text-3xl font-bold mb-4">
             Prediction: {result.prediction}
           </h2>
 
-          <p className="mb-6 text-lg">
-            Confidence: {(result.confidence * 100).toFixed(2)}%
+          <p className="text-lg">
+            Random Forest Confidence:
+            <span className="font-bold ml-2 text-blue-600">
+              {(result.rf_confidence * 100).toFixed(2)}%
+            </span>
+          </p>
+
+          <p className="text-lg mb-6">
+            Logistic Regression Confidence:
+            <span className="font-bold ml-2 text-green-600">
+              {(result.lr_confidence * 100).toFixed(2)}%
+            </span>
           </p>
 
           {result.shap_plot && (
-            <div>
-              <h3 className="text-lg font-semibold mb-3">
-                Feature Impact (SHAP Waterfall)
-              </h3>
-              <img
-                src={`data:image/png;base64,${result.shap_plot}`}
-                alt="SHAP Plot"
-                className="w-full"
-              />
-            </div>
+            <img
+              src={`data:image/png;base64,${result.shap_plot}`}
+              className="w-full rounded-xl border"
+            />
           )}
+
         </div>
       )}
 
